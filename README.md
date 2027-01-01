@@ -180,3 +180,5 @@ docker compose up --build
 ## License
 
 MIT License — see [LICENSE](LICENSE).
+
+# Smart-Job-Tracker
